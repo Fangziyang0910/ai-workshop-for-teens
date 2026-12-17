@@ -69,6 +69,6 @@ GitHub保存教案、课件、工程、模板、资源清单、校验值和恢�
 
 ## 课件协作与授课包
 
-课件（PPT/PPTX）及音视频素材通过 Git LFS 管理，文档和代码使用普通 Git。首次克隆或拉取前，请在自己的电脑安装 Git LFS 并运行 `git lfs install`；克隆后如有需要可运行 `git lfs pull`。安装及使用方法见 [Git LFS 官方网站](https://git-lfs.com/)。使用 GitHub 网页下载源码压缩包时，LFS 文件可能只是指针；授课请从 [Releases](https://github.com/Fangziyang0910/ai-workshop-for-teens/releases) 下载完整授课包。
+课件（PPTX）、视频和文档都用普通 Git 保存，克隆后即可使用，不需要安装 Git LFS。GitHub 单个文件不能超过 100MB，课件放入视频和图片前先压缩，视频长边一般不超过 1280 像素。每份课件和手册只保留最终版，沿用原文件名，旧版本从 Git 历史中查找。2026 年 12 月以前的旧版本课件和视频曾存放在 Git LFS 中，签出这些历史版本仍需要 Git LFS。授课也可从 [Releases](https://github.com/Fangziyang0910/ai-workshop-for-teens/releases) 下载完整授课包。
 
-多人协作时先沟通正在编辑的课件：Git LFS 保存不同版本，但无法自动合并同一 PPT 的并行修改。提交前先拉取最新版本，并检查放映与视频。第三方安装包、缓存与服务器镜像仍在本地资源目录中，不纳入 Git；发布的授课包也不包含它们。
+多人协作时先沟通正在编辑的课件：Git 无法自动合并同一 PPT 的并行修改。提交前先拉取最新版本，并检查放映与视频。第三方安装包、缓存与服务器镜像仍在本地资源目录中，不纳入 Git；发布的授课包也不包含它们。
